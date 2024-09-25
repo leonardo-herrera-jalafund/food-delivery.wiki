@@ -1,19 +1,22 @@
 # Food Delivery App
 
 ## Members
-Leonardo Alberto Herrera Rosales
+Leonardo Alberto Herrera Rosales  
 Ronaldo Mendoza Mallcu
 
 ## Plan
-Project Objectives
-This project aims to develop a Delivery App using Microservices Architecture.
+This project aims to develop a Delivery App using Microservices Architecture.  
 Services:
+* Order Service
+* User Service
+* Restaurant Service
+* Notification Service
+* Payment Service
+
+## Technologies
 
 
-2. Technologies
-
-
-3. Conventions
+## Conventions
 
 GItflow
 
